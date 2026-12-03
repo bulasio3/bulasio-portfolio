@@ -69,3 +69,28 @@
 @media(max-width:900px){.security-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-practice-panel{grid-template-columns:1fr;gap:17px}}
 @media(max-width:640px){.security-tools-heading{display:block}.security-tools-heading>span{display:block;margin-top:7px}.security-tools-grid{gap:8px}.security-tool-card{padding:13px 10px;gap:9px}.tool-symbol{flex-basis:32px;width:32px;height:32px;font-size:14px}.security-tool-card h4{font-size:10px}.security-tool-card p{font-size:8px}.lab-practice-panel{padding:20px 16px}.certificate-card{padding:20px 16px;gap:12px}.certificate-mark{flex-basis:38px;width:38px;height:38px}.certificate-copy h3{font-size:15px}.certificate-seal{right:14px;top:14px;width:28px;height:28px}.client-work-callout{display:block;padding:22px 18px}.client-work-callout .button{margin-top:17px;width:100%}}
 @media(hover:none){.security-tool-card:hover,.lab-platform:hover{transform:none}}
+
+
+/* Personal brand focus cards */
+.focus-section{display:grid;grid-template-columns:.72fr 1.28fr;gap:42px;align-items:center;padding-top:26px;padding-bottom:82px}
+.focus-intro h2{font-size:clamp(32px,4vw,45px);line-height:1.12;letter-spacing:-.065em;margin:0 0 14px}
+.focus-intro>p:last-child{max-width:310px;color:var(--muted);font-size:12px;line-height:1.85;margin:0}
+.focus-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.focus-card{position:relative;display:flex;min-height:245px;flex-direction:column;align-items:flex-start;padding:20px 17px 17px;background:linear-gradient(150deg,rgba(21,27,37,.96),rgba(13,17,24,.96));border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .25s,border-color .25s,background .25s}
+.focus-card::after{content:"";position:absolute;width:145px;height:145px;right:-75px;top:-78px;border-radius:50%;background:var(--focus-glow);filter:blur(3px);opacity:.65;transition:transform .3s,opacity .3s}
+.focus-card:hover{transform:translateY(-6px);border-color:var(--focus-border);background:#171d28}
+.focus-card:hover::after{transform:scale(1.35);opacity:1}
+.focus-cyber{--focus-glow:rgba(101,216,208,.2);--focus-border:rgba(101,216,208,.55)}
+.focus-engineering{--focus-glow:rgba(167,139,250,.22);--focus-border:rgba(167,139,250,.55)}
+.focus-web{--focus-glow:rgba(103,153,255,.18);--focus-border:rgba(103,153,255,.5)}
+.focus-card-number{position:relative;z-index:1;color:#8290a1;font:8px var(--mono);letter-spacing:.12em}
+.focus-card-icon{position:relative;z-index:1;display:grid;place-items:center;width:39px;height:39px;margin:21px 0 13px;border:1px solid var(--focus-border);border-radius:10px;background:var(--focus-glow);color:#d6d0ff;font:17px var(--mono)}
+.focus-cyber .focus-card-icon{color:var(--cyan)}
+.focus-card h3{position:relative;z-index:1;font-size:14px;letter-spacing:-.035em;margin:0 0 7px}
+.focus-card p{position:relative;z-index:1;color:var(--muted);font-size:10px;line-height:1.75;margin:0 0 18px}
+.focus-card-link{position:relative;z-index:1;display:flex;align-items:center;gap:8px;margin-top:auto;color:#d7dce6;font-size:9px;font-weight:800}
+.focus-card-link b{color:var(--cyan);font-size:12px;transition:transform .2s}
+.focus-card:hover .focus-card-link b{transform:translate(3px,-2px)}
+@media(max-width:900px){.focus-section{grid-template-columns:1fr;gap:25px;padding-top:10px;padding-bottom:65px}.focus-intro>p:last-child{max-width:560px}.focus-card{min-height:225px}}
+@media(max-width:640px){.focus-section{padding-bottom:55px}.focus-grid{grid-template-columns:1fr;gap:9px}.focus-card{min-height:190px;padding:17px}.focus-card-icon{margin:14px 0 10px}.focus-card p{max-width:440px}}
+@media(hover:none){.focus-card:hover{transform:none}}
