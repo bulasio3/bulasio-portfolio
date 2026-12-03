@@ -94,3 +94,15 @@
 @media(max-width:900px){.focus-section{grid-template-columns:1fr;gap:25px;padding-top:10px;padding-bottom:65px}.focus-intro>p:last-child{max-width:560px}.focus-card{min-height:225px}}
 @media(max-width:640px){.focus-section{padding-bottom:55px}.focus-grid{grid-template-columns:1fr;gap:9px}.focus-card{min-height:190px;padding:17px}.focus-card-icon{margin:14px 0 10px}.focus-card p{max-width:440px}}
 @media(hover:none){.focus-card:hover{transform:none}}
+
+
+/* Project case-study details */
+.case-study{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:21px 0 10px;padding-top:17px;border-top:1px solid var(--line)}
+.case-study>div{min-width:0}
+.case-study>div>span{display:block;color:var(--cyan);font:8px var(--mono);letter-spacing:.12em;margin-bottom:7px}
+.case-study>div>p{margin:0;color:#aab3c1;font-size:10px;line-height:1.8}
+.project-disclaimer{margin:12px 0 5px;color:#788494;font-size:9px;line-height:1.7;font-style:italic}
+.project-card{transition:border-color .25s,transform .25s}
+.project-card:hover{border-color:rgba(167,139,250,.34)}
+.project-main{min-width:0}
+@media(max-width:700px){.case-study{grid-template-columns:1fr;gap:12px}.case-study>div{display:grid;grid-template-columns:115px 1fr;gap:10px;align-items:start}.case-study>div>span{margin:3px 0 0}.case-study>div>p{font-size:10px}}
