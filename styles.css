@@ -122,3 +122,15 @@
 .journey-complete .journey-count{background:rgba(34,211,238,.15)}
 @media(max-width:760px){.journey-track{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.journey-heading{display:block}.journey-heading>p{margin-top:9px}.journey-track{grid-template-columns:1fr}.journey-step{display:grid;grid-template-columns:30px 1fr;column-gap:12px;padding:14px}.journey-count{grid-row:1 / span 3;margin:0}.journey-step>div{min-width:0}}
+
+
+/* Mind Your Mind project artwork */
+.art-mind{background:radial-gradient(circle at 50% 48%,rgba(92,76,146,.62),transparent 56%),linear-gradient(140deg,#1a2631,#111823 72%)}
+.mind-orbit{position:absolute;width:170px;height:170px;border:1px solid rgba(143,211,211,.3);border-radius:50%;transform:rotate(-28deg) scaleY(.48)}
+.mind-orbit-one{box-shadow:0 0 32px rgba(94,196,190,.08)}
+.mind-orbit-two{transform:rotate(58deg) scaleY(.48);border-color:rgba(181,154,255,.38)}
+.mind-core{position:relative;z-index:1;width:112px;height:112px;display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px solid rgba(185,169,255,.45);border-radius:50%;background:linear-gradient(145deg,rgba(44,52,76,.95),rgba(23,34,47,.96));box-shadow:0 0 40px rgba(138,119,211,.2)}
+.mind-core span{font:9px var(--mono);color:#9ee0dc;letter-spacing:.12em}
+.mind-core b{margin-top:4px;color:#f0edff;font-size:16px;line-height:.95;letter-spacing:.08em;text-align:center}
+.mind-core i{width:23px;height:2px;margin-top:8px;background:#91d9d4;border-radius:2px}
+.mind-caption{position:absolute;bottom:17px;color:#9ca9b8;font:7px var(--mono);letter-spacing:.13em;text-align:center}
